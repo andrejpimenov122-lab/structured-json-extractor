@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use Structured JSON Extractor in your research, please cite it as below."
+title: "Structured JSON Extractor: Deterministic Schema Extraction with Source-Span Evidence"
+version: 0.3.1
+date-released: 2026-11-29
+license: MIT
+# Repository planned, published after the owner pushes.
+repository-code: "https://github.com/andrejpimenov122-lab/structured-json-extractor"
+url: "https://huggingface.co/spaces/snsnshnwh/structured-json-extractor"
+abstract: >-
+  Deterministic structured JSON schema extractor with source-span evidence,
+  replay hashes, JSON repair, schema validation, PII redaction, and streaming
+  JSONL support.
+keywords:
+  - json
+  - schema
+  - extraction
+  - validation
+  - structured-output
+  - gradio
+  - jsonl
+  - pii-redaction
+authors:
+  - family-names: "Carl"
+    given-names: "Independent Researcher"
+    email: "andreyy.2200223@gmail.com"

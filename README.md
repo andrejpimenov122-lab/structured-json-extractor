@@ -12,6 +12,10 @@ license: mit
 
 # 🧩 Structured JSON Schema Extractor (`v0.2.0`, ZeroGPU Ready)
 
+> [![PyPI](https://img.shields.io/pypi/v/structured-json-extractor.svg)](https://pypi.org/project/structured-json-extractor/) [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/andrejpimenov122-lab/mcp-shieldwall/blob/main/LICENSE)
+>
+> ⭐ **Part of the [MCP Shieldwall Open-Source AI Security & FinOps Suite](https://github.com/andrejpimenov122-lab/mcp-shieldwall)** — if this tool saves you time or API spend, please **[star our main repository on GitHub](https://github.com/andrejpimenov122-lab/mcp-shieldwall)**!
+
 Open-source Hugging Face Space converting unstructured invoices, logs, and operational tickets into validated JSON objects with source-span evidence, replay hashes, and `@spaces.GPU` acceleration support (gracefully falling back to CPU).
 
 ## Fast Build Design
